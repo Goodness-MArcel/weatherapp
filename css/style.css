@@ -1,0 +1,78 @@
+ :root {
+      --gold: #b89778;
+      --gold-dark: #d4af37;
+      --brown: #3c2f2f;
+      --cream: #faf6f0;
+      --light: #f8f1e9;
+    }
+
+    body {
+      background: linear-gradient(135deg, #f5e6d3 0%, #e2d1c3 100%);
+      min-height: 100vh;
+      font-family: 'Lora', serif;
+      color: var(--brown);
+    }
+
+    h1, h2, h3, h4, .display-4 { font-family: 'Playfair Display', serif; }
+
+    /* Hero */
+    .hero {
+      background: url('https://images.unsplash.com/photo-1501630834273-4b5604d2ee31?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80') no-repeat center center/cover;
+      color: white;
+      text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+      position: relative;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(60, 47, 47, 0.6);
+      z-index: 1;
+    }
+    .hero > * { position: relative; z-index: 2; }
+
+    /* Navbar */
+    .navbar {
+      background: rgba(60, 47, 47, 0.9) !important;
+      backdrop-filter: blur(10px);
+      border-bottom: 2px solid var(--gold);
+    }
+
+    /* Cards */
+    .card {
+      background: var(--cream);
+      border: 2px solid var(--gold);
+      border-radius: 15px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+      transition: transform 0.3s ease;
+    }
+    .card:hover { transform: translateY(-5px); }
+
+    .weather-icon {
+      font-size: 4.5rem;
+      color: var(--gold);
+    }
+
+    .forecast-card {
+      text-align: center;
+      background: var(--light);
+    }
+
+    .btn-gold {
+      background: var(--gold);
+      border: none;
+      color: white;
+      font-weight: 600;
+    }
+    .btn-gold:hover {
+      background: var(--gold-dark);
+      color: white;
+    }
+
+    footer {
+      background: var(--brown);
+      color: #ddd;
+      font-size: 0.9rem;
+    }
+    footer a { color: var(--gold); text-decoration: none; }
+    footer a:hover { color: #fff; }
